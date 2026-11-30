@@ -9,7 +9,7 @@ export default function Results() {
         </div>
         <h2>Great!</h2>
         <p className="results__message">
-          You scored higher than 65% of the people who have taken this test
+          You scored higher than 65% of the people who have taken these tests.
         </p>
       </div>
     </>

@@ -88,11 +88,11 @@ h6 {
 
 .card-container {
     display: grid;
-    padding-inline: 24px;
+    padding-inline: 30px;
 }
 
 .results__container {
-    background-image: var(--gradient-fade);
+    background-image: var(--gradient);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -106,10 +106,11 @@ h6 {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    background-image: var(--gradient);
-    width: 100px;
-    height: 100px;
+    background-image: var(--gradient-fade);
+    width: 150px;
+    height: 150px;
     border-radius: 50%;
+    margin-block: 24px;
 }
 
 .summary__container {
@@ -160,6 +161,7 @@ button {
 
 h1 {
     color: var(--navy-mid);
+    margin-block-start: 24px;
 }
 
 button {
@@ -182,6 +184,7 @@ button {
     color: var(--navy-mid);
     font-size: var(--fs-18px);
     font-weight: var(--fw-medium);
+    margin-block-end: 40px;
 
 }
 
@@ -197,6 +200,7 @@ h2 {
     font-size: var(--fs-24px);
     font-weight: var(--fw-bold);
     color: var(--white);
+    margin-block-end: 8px;
 }
 
 .cognition__name,
@@ -250,5 +254,3 @@ h2 {
     }
 
 }
-
-@media (min-width: 775px) {}
