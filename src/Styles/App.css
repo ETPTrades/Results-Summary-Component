@@ -15,6 +15,19 @@
     --green-light: hsl(162, 63%, 97%);
     --gradient-fade: linear-gradient(hsl(256, 71%, 46%), hsl(241, 72%, 46%));
     --gradient: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    /* FONTS */
+
+    --fs-16px: 1rem;
+    --fs-18px: 1.125rem;
+    --fs-24px: 1.5rem;
+    --fs-32px: 2rem;
+    --fs-56px: 3.5rem;
+    --fs-72: 4.5rem;
+
+    /* WEIGHTS */
+    --fw-medium: 500;
+    --fw-bold: 700;
+    --fw-extra-bold: 800;
 }
 
 /*CSS RESET*/
@@ -75,6 +88,7 @@ h6 {
 
 .card-container {
     display: grid;
+    padding-inline: 24px;
 }
 
 .results__container {
@@ -84,6 +98,7 @@ h6 {
     justify-content: center;
     align-items: center;
     text-align: center;
+    border-radius: 0 0 30px 30px;
 }
 
 .results__image {
@@ -100,7 +115,7 @@ h6 {
 .summary__container {
     display: flex;
     flex-direction: column;
-    padding-inline: 24px;
+    /* padding-inline: 24px; */
 }
 
 button {
@@ -136,3 +151,104 @@ button {
     align-items: center;
     justify-content: center;
 }
+
+h1,
+.summary__header,
+button {
+    font-size: var(--fs-18px);
+}
+
+h1 {
+    color: var(--navy-mid);
+}
+
+button {
+    font-size: var(--fs-18px);
+    font-weight: var(--fw-bold);
+}
+
+.results__score {
+    font-size: var(--fs-56px);
+    font-weight: var(--fw-extra-bold);
+    color: var(--white);
+}
+
+.results__total-score {
+    font-size: var(--fs-16px);
+    font-weight: var(--fw-bold);
+}
+
+.results__message {
+    color: var(--navy-mid);
+    font-size: var(--fs-18px);
+    font-weight: var(--fw-medium);
+
+}
+
+.results__total-score {
+    color: var(--navy-mid);
+}
+
+.results__message {
+    font-weight: var(--fw-medium);
+}
+
+h2 {
+    font-size: var(--fs-24px);
+    font-weight: var(--fw-bold);
+    color: var(--white);
+}
+
+.cognition__name,
+.cognition__score {
+    font-size: var(--fs-16px);
+    font-weight: var(--fw-medium);
+}
+
+.cognition__score {
+    font-weight: var(--fw-bold);
+}
+
+/* MEDIA QUERIES */
+
+@media (min-width: 450px) {
+    .results__score {
+        font-size: var(--fs-72);
+    }
+
+    .results__total-score {
+        font-size: var(--fs-18px);
+    }
+
+    .results__message {
+        font-size: var(--fs-18px);
+    }
+
+    h2 {
+        font-size: var(--fs-32px);
+    }
+
+    .cognition__name,
+    .cognition__score {
+        font-size: var(--fs-18px);
+    }
+}
+
+@media (min-width: 450px) and (max-width: 768px) {
+
+    .results__total-score,
+    .results__message,
+    .cognition__name,
+    .cognition__score {
+        font-size: var(--fs-18px);
+    }
+
+    h1,
+    .summary__header {
+        font-size: var(--fs-24px);
+        font-weight: var(--fw-bold);
+    }
+
+}
+
+@media (min-width: 775px) {}

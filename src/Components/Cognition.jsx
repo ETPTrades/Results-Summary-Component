@@ -3,10 +3,10 @@ export default function Cognition({ image, name, score, colors }) {
     <div className="cognition__container" style={colors}>
       <div className="cognition__category-container">
         <img src={image} alt="" />
-        <span>{name}</span>
+        <span className="cognition__name">{name}</span>
       </div>
       <div className="cognition__score-container">
-        <span>{score} / 100</span>
+        <span className="cognition__score">{score} / 100</span>
       </div>
     </div>
   );
