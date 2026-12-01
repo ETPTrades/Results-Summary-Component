@@ -1,9 +1,11 @@
-export default function Cognition({ image, name, score, colors }) {
+export default function Cognition({ category, score, icon }) {
   return (
-    <div className="cognition__container" style={colors}>
+    <div
+      className={`cognition__container cognition__container-${category.toLowerCase()}`}
+    >
       <div className="cognition__category-container">
-        <img src={image} alt="" />
-        <span className="cognition__name">{name}</span>
+        <img src={icon} alt="" />
+        <span className="cognition__name">{category}</span>
       </div>
       <div className="cognition__score-container">
         <span className="cognition__score">{score} / 100</span>

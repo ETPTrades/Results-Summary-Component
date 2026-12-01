@@ -1,55 +1,29 @@
 import Cognition from "./Cognition.jsx";
+import { useState, useEffect } from "react";
 
 export default function Summary() {
-  const cognitiveArr = [
-    {
-      id: 1,
-      image: "../assets/images/icon-reaction.svg",
-      name: "Reaction",
-      score: 80,
-      colors: { color: "var(--red-dark)", backgroundColor: "var(--red-light)" },
-    },
-    {
-      id: 2,
-      image: "../assets/images/icon-memory.svg",
-      name: "Memory",
-      score: 92,
-      colors: {
-        color: "var(--yellow-dark)",
-        backgroundColor: "var(--yellow-light)",
-      },
-    },
-    {
-      id: 3,
-      image: "../assets/images/icon-verbal.svg",
-      name: "Verbal",
-      score: 61,
-      colors: {
-        color: "var(--green-dark)",
-        backgroundColor: "var(--green-light)",
-      },
-    },
-    {
-      id: 4,
-      image: "../assets/images/icon-visual.svg",
-      name: "Visual",
-      score: 73,
-      colors: {
-        color: "var(--blue-dark)",
-        backgroundColor: "var(--blue-light)",
-      },
-    },
-  ];
+  const [data, setData] = useState([]);
+  useEffect(() => {
+    fetch("./data.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`Request failed: ${response.status}`);
+        return response.json();
+      })
+      .then((data) => {
+        setData(data);
+        return data;
+      })
+      .catch((error) => console.log("Error: ", error));
+  }, []);
   return (
     <div className="summary__container">
       <p className="summary__header">Summary</p>
-      {cognitiveArr.map((sense) => (
+      {data.map((sense) => (
         <Cognition
-          key={sense.id}
-          image={sense.image}
-          name={sense.name}
+          key={sense.category}
+          category={sense.category}
           score={sense.score}
-          colors={sense.colors}
+          icon={sense.icon}
         />
       ))}
       <button>Continue</button>
