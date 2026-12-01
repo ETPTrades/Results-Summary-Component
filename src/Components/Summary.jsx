@@ -42,12 +42,7 @@ export default function Summary() {
   ];
   return (
     <div className="summary__container">
-      <p
-        className="summary__header"
-        style={{ marginBlock: "24px", color: "var(--navy-dark)" }}
-      >
-        Summary
-      </p>
+      <p className="summary__header">Summary</p>
       {cognitiveArr.map((sense) => (
         <Cognition
           key={sense.id}
