@@ -201,6 +201,11 @@ button {
     font-weight: var(--fw-bold);
 }
 
+button:hover {
+    background-image: var(--gradient);
+    cursor: pointer;
+}
+
 .results__score {
     font-size: var(--fs-56px);
     font-weight: var(--fw-extra-bold);
