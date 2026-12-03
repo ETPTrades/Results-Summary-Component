@@ -11,7 +11,6 @@ export default function Summary() {
       })
       .then((data) => {
         setData(data);
-        return data;
       })
       .catch((error) => console.log("Error: ", error));
   }, []);

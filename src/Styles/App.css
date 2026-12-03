@@ -40,8 +40,6 @@
 }
 
 body {
-    padding: 0;
-    margin: 0;
     font-family: "Hanken Grotesk", Arial, Helvetica, sans-serif;
 }
 
@@ -89,6 +87,7 @@ h6 {
 .card-container {
     display: grid;
     padding-inline: 30px;
+    min-width: 255px;
 }
 
 .results__container {
@@ -197,7 +196,6 @@ h1 {
 }
 
 button {
-    font-size: var(--fs-18px);
     font-weight: var(--fw-bold);
 }
 
@@ -221,7 +219,7 @@ button:hover {
 
 .results__message {
     color: var(--navy-mid);
-    font-size: var(--fs-18px);
+    font-size: var(--fs-16px);
     font-weight: var(--fw-medium);
     margin-block-end: 40px;
 
@@ -266,7 +264,6 @@ h2 {
     }
 
     .card-container {
-        display: grid;
         grid-template-columns: repeat(2, 1fr);
         grid-template-areas: "result summary";
         border-radius: 30px;
@@ -284,10 +281,6 @@ h2 {
 
     h2 {
         margin-block-end: 16px;
-    }
-
-    .summary__container {
-        background-color: var(--white);
     }
 
     .summary__container>.cognition__container:last-of-type {
