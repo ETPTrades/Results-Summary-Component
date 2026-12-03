@@ -112,6 +112,14 @@ h6 {
     margin-block: 24px;
 }
 
+.results__message {
+    color: var(--navy-mid);
+    font-size: var(--fs-16px);
+    font-weight: var(--fw-medium);
+    margin-block-end: 40px;
+
+}
+
 .summary__container {
     display: flex;
     flex-direction: column;
@@ -215,14 +223,6 @@ button:hover {
     font-weight: var(--fw-bold);
     color: var(--navy-mid);
     opacity: 0.5;
-}
-
-.results__message {
-    color: var(--navy-mid);
-    font-size: var(--fs-16px);
-    font-weight: var(--fw-medium);
-    margin-block-end: 40px;
-
 }
 
 .results__message {

@@ -1,7 +1,3 @@
-# Frontend Mentor - Results summary component solution
-
-This is a solution to the [Results summary component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
-
 ## Table of contents
 
 - [Overview](#overview)
@@ -17,29 +13,25 @@ This is a solution to the [Results summary component challenge on Frontend Mento
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
-**Note: Delete this note and update the table of contents based on what sections you keep.**
+# Frontend Mentor - Results summary
 
 ## Overview
 
 ### The challenge
 
+This is an HTML / CSS only project, but there was also a provided JSON file for the test results to practice working with data fetching. The challenge was to build out this results component using React components, and getting it to look as close to the design as possible by using the Figma designs provided in the project folder.
+
 Users should be able to:
 
 - View the optimal layout for the interface depending on their device's screen size
+
 - See hover and focus states for all interactive elements on the page
-- **Bonus**: Use the local JSON data to dynamically populate the content
+
+- BONUS: Use the local JSON data to dynamically populate the content
 
 ### Screenshot
 
-![](./screenshot.jpg)
-
-Add a screenshot of your solution. The easiest way to do this is to use Firefox to view your project, right-click the page and select "Take a Screenshot". You can choose either a full-height screenshot or a cropped one based on how long the page is. If it's very long, it might be best to crop it.
-
-Alternatively, you can use a tool like [FireShot](https://getfireshot.com/) to take the screenshot. FireShot has a free option, so you don't need to purchase it. 
-
-Then crop/optimize/edit your image however you like, add it to your project, and update the file path in the image above.
-
-**Note: Delete this note and the paragraphs above when you add your screenshot. If you prefer not to add a screenshot, feel free to remove this entire section.**
+![Design preview for the Results Summary Component coding challenge](./assets/images/screenshot.png)
 
 ### Links
 
@@ -48,6 +40,16 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 
 ## My process
 
+Before I do any coding I look at the design and see how I might go about putting it together. Since this was my very first React project, the goal was to build using components. From there I asked myself how many components do I see in the design, and where would I place them. Whenever I saw a component that had the same basic structure to it, I would think "loop", or since this is React, ".map()". Once I had gotten my ideas onto paper it was time to begin.
+
+As always I prefer to get the HMTL onto the page first; get the basic structure going so I have an outline to work with. However, since this is a React project, the first step was to get the basic structure of each component onto the page first.
+
+Once I had all of the components I needed, it was time for some styling. I styled the application using a mobile-first approach, and once that was complete I created the media queries to style for tablet and desktop designs.
+
+For starters, I hard coded the information so I could see how the content of the page would look first, then after everything was looking good, I removed the hard coded information and used the data in the data.json file to dynamically populate the UI.
+
+After that was completed and everything was working properly, I did some fine tuning to the styles, did some clean up(got rid of repetitive and unnecessary code), and with that my project was completed.
+
 ### Built with
 
 - Semantic HTML5 markup
@@ -55,69 +57,50 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
-- [React](https://reactjs.org/) - JS library
-- [Next.js](https://nextjs.org/) - React framework
-- [Styled Components](https://styled-components.com/) - For styles
-
-**Note: These are just examples. Delete this note and replace the list above with your own choices**
+- React
+- Fetch API
 
 ### What I learned
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+Even though this project left me with more questions than answers, there was one thing I did learn:
 
-To see how you can add code snippets, see below:
+- Passing Expressions into className: In my Cognition container, I needed to accomplish a couple of things:
 
-```html
-<h1>Some HTML code I'm proud of</h1>
+1: Needed to add base container styles to each cognition component
+
+2: Needed to add specific styles to each container via ".map()" method which was implimented in the Summary component.
+
+What I learned here was that you could add expressions into the "className" value. The reason this was necessary was because for each Cognition component, I needed the same base styles, plus the specific styles.
+In my App.css file, I created specific selectors to hold the color, as well as the background color for each. But in order to access them, I needed to access the class from the App.css file, and the category property from data.json.
+
+(use code snippets)
+
 ```
-```css
-.proud-of-this-css {
-  color: papayawhip;
-}
-```
-```js
-const proudOfThisFunc = () => {
-  console.log('🎉')
-}
+className={`cognition__container cognition__container-${category.toLowerCase()}`}
 ```
 
-If you want more help with writing markdown, we'd recommend checking out [The Markdown Guide](https://www.markdownguide.org/) to learn more.
+If yo're still confused, feel free to check out the data.json file, as well as my components file for a more in depth look.
 
-**Note: Delete this note and the content within this section and replace with your own learnings.**
+On a more general level, this was my first time building a project using components, so the whole import / export approach was very tricky to start. After reviewing the basics of the two, I was able to get the hang of it.
 
 ### Continued development
 
-Use this section to outline areas that you want to continue focusing on in future projects. These could be concepts you're still not completely comfortable with or techniques you found useful that you want to refine and perfect.
-
-**Note: Delete this note and the content within this section and replace with your own plans for continued development.**
+This is just the first of MANY React projects that I'll be building. My goal is to become a React developer, so moving forward I'll be tackling all projects that are React based. Up until this point I've only been creating the front-end UI part of applications, but this coming year I'll be learning about backend engineering, and once we get that going I'll be adding that back end functionality to my projects moving forward.
 
 ### Useful resources
 
-- [Example resource 1](https://www.example.com) - This helped me for XYZ reason. I really liked this pattern and will use it going forward.
-- [Example resource 2](https://www.example.com) - This is an amazing article which helped me finally understand XYZ. I'd recommend it to anyone still learning this concept.
+[How to Fetch Data] (https://dev.to/paperbyte/async-await-vs-fetchthen-20oe)
 
-**Note: Delete this note and replace the list above with resources that helped you during the challenge. These could come in handy for anyone viewing your solution or for yourself when you look back on this project in the future.**
+[React Quick Start](https://react.dev/learn)
+
+This was an article I've read several times from start to finish. These front-end mentor projects have now move beyond simple web design, and have now incorporated more advanced functionality into these projects, such as data fetching. When I'm learning something new, it's crucial that I re-visit topics and exercises to really cement the knowledge and skill, and this was a key resource that I used to do just that. I am of course no "data fetching expert". just yet, but I will be.
+
+Since my primary focus is becoming an expert in React, the React documentation is like the bible of web development for me right now. It has everything I could ever need for more in depth knowledge; from state and hooks, to more advanced topics like queueing state updates. For me, this is required reading from here on out.
 
 ### AI Collaboration
 
-Describe how you used AI tools (if any) during this project. This helps demonstrate your ability to work effectively with AI assistants.
-
-- What tools did you use (e.g., ChatGPT, Claude, GitHub Copilot)?
-- How did you use them (e.g., debugging, generating boilerplate, brainstorming solutions)?
-- What worked well? What didn't?
-
-**Note: Delete this note and the content above if you didn't use AI, or replace with your own experience.**
+Not a whole lot of AI used in my projects just yet. My main focus it to learn the ins and outs of web development by building projects free-hand from the ground up, and that's what I'll continue to do for the next couple of projects. I did however use the built-in chat in vscode. I use this chat to ask questions when I get stuck, or I'm not sure about how to write a code block. The way I go about using it is I'll have an idea, I'll make the first attempt on my own, and if it fails, I'll try again until I have no more ideas left to try. That's when I'll ask the AI chat where I'm going wrong. For the most part I'll simply ask it to put my on the right track, rather than having it give me the answer, because then you don't learn. For me, AI is just a tutor right now, not the solution to completing my projects.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
-**Note: Delete this note and add/remove/edit lines above based on what links you'd like to share.**
-
-## Acknowledgments
-
-This is where you can give a hat tip to anyone who helped you out on this project. Perhaps you worked in a team or got some inspiration from someone else's solution. This is the perfect place to give them some credit.
-
-**Note: Delete this note and edit this section's content as necessary. If you completed this challenge by yourself, feel free to delete this section entirely.**
+- Frontend Mentor - [@ETPTrades](https://www.frontendmentor.io/profile/ETPTrades)
