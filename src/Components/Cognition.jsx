@@ -8,7 +8,9 @@ export default function Cognition({ category, score, icon }) {
         <span className="cognition__name">{category}</span>
       </div>
       <div className="cognition__score-container">
-        <span className="cognition__score">{score} / 100</span>
+        <span className="cognition__score">
+          {score} <span className="cognition__total-score">/ 100</span>
+        </span>
       </div>
     </div>
   );

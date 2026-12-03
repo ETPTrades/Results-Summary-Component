@@ -176,6 +176,15 @@ button {
     justify-content: center;
 }
 
+.cognition__score {
+    color: var(--navy-dark);
+}
+
+.cognition__total-score {
+    color: var(--navy-dark);
+    opacity: 0.5;
+}
+
 h1,
 .summary__header,
 button {
@@ -201,6 +210,8 @@ button {
 .results__total-score {
     font-size: var(--fs-16px);
     font-weight: var(--fw-bold);
+    color: var(--navy-mid);
+    opacity: 0.5;
 }
 
 .results__message {
@@ -209,10 +220,6 @@ button {
     font-weight: var(--fw-medium);
     margin-block-end: 40px;
 
-}
-
-.results__total-score {
-    color: var(--navy-mid);
 }
 
 .results__message {
