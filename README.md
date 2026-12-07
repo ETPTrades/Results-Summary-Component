@@ -13,7 +13,6 @@
   - [Useful resources](#useful-resources)
   - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
 
 # Frontend Mentor - Results summary Component
 
@@ -39,7 +38,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
+- Solution URL: [Check out my solution here!](https://github.com/ETPTrades/Results-Summary-Component)
 - Live Site URL: [Add live site URL here](https://your-live-site-url.com)
 
 ## My process
@@ -83,13 +82,13 @@ In my App.css file, I created specific selectors to hold the color, as well as t
 className={`cognition__container cognition__container-${category.toLowerCase()}`}
 ```
 
-If yo're still confused, feel free to check out the data.json file, as well as my components file for a more in depth look.
+If you're still confused, feel free to check out the data.json file, as well as my components file for a more in depth look.
 
 On a more general level, this was my first time building a project using components, so the whole import / export approach was very tricky to start. After reviewing the basics of the two, I was able to get the hang of it.
 
 ### Continued development
 
-This is just the first of MANY React projects that I'll be building. My goal is to become a React developer, so moving forward I'll be tackling all projects that are React based. Up until this point I've only been creating the front-end UI part of applications, but this coming year I'll be learning about backend engineering, and once we get that going I'll be adding that back end functionality to my projects moving forward.
+This is just the first of MANY React projects that I'll be building. My goal is to become a React developer, so moving forward I'll be tackling all front-end mentor projects that are React based. Up until this point I've only been creating the front-end UI part of applications, but this coming year I'll be learning about backend engineering, and once we get that going I'll be adding that back end functionality to my projects moving forward.
 
 ### Useful resources
 

@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 export default function Summary() {
   const [data, setData] = useState([]);
   useEffect(() => {
-    fetch("./data.json")
+    fetch(`${import.meta.env.BASE_URL}data.json`)
       .then((response) => {
         if (!response.ok) throw new Error(`Request failed: ${response.status}`);
         return response.json();

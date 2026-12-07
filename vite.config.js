@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Results-Summary-Component',
+  base: '/Results-Summary-Component/',
   plugins: [react()],
 })
