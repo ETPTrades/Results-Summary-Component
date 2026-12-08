@@ -225,11 +225,6 @@ button:hover {
     opacity: 0.5;
 }
 
-.results__message {
-    font-size: var(--fs-16px);
-    font-weight: var(--fw-medium);
-}
-
 .summary__header {
     margin-block: 24px;
     color: var(--navy-dark);
