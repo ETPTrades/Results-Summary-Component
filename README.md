@@ -39,7 +39,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Check out my solution here!](https://github.com/ETPTrades/Results-Summary-Component)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Check out the live site here!](https://etptrades.github.io/Results-Summary-Component/)
 
 ## My process
 
